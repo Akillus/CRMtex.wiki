@@ -1,3 +1,3 @@
 Welcome to the CRMtex wiki!
 
-This page is to document new idea for improving the model.
+This page is made to document new ideas and improving the model.
